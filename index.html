@@ -221,31 +221,6 @@
         font-size: 1rem;
       }
 
-      .highlights {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 12px;
-      }
-
-      .highlight {
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        padding: 14px;
-        background: var(--surface-soft);
-      }
-
-      .highlight strong {
-        display: block;
-        color: var(--accent-strong);
-        font-size: 1.3rem;
-        line-height: 1.1;
-      }
-
-      .highlight span {
-        color: var(--muted);
-        font-size: 0.86rem;
-      }
-
       .timeline {
         display: grid;
         gap: 18px;
@@ -325,20 +300,17 @@
         font-weight: 700;
       }
 
-      .stack-list,
       .compact-list {
         display: grid;
         gap: 12px;
         list-style: none;
       }
 
-      .stack-list li,
       .compact-list li {
         color: var(--muted);
         font-size: 0.93rem;
       }
 
-      .stack-list strong,
       .compact-list strong {
         display: block;
         color: var(--ink);
@@ -365,10 +337,6 @@
         .hero,
         .content {
           padding: 32px 24px;
-        }
-
-        .highlights {
-          grid-template-columns: 1fr;
         }
       }
 
@@ -401,7 +369,7 @@
       @media print {
         @page {
           size: A4;
-          margin: 8mm;
+          margin: 6mm;
         }
 
         body {
@@ -427,10 +395,6 @@
         .content {
           grid-template-columns: minmax(0, 1fr) 230px;
           gap: 20px;
-        }
-
-        .highlights {
-          grid-template-columns: repeat(3, minmax(0, 1fr));
         }
 
         .hero,
@@ -482,20 +446,12 @@
           break-after: avoid;
         }
 
-        .highlight {
-          padding: 8px;
-        }
-
-        .highlight strong {
-          font-size: 1rem;
-        }
-
-        .highlight span {
-          font-size: 0.74rem;
+        .summary {
+          font-size: 0.76rem;
         }
 
         .timeline {
-          gap: 8px;
+          gap: 5px;
         }
 
         .experience-item {
@@ -505,6 +461,60 @@
 
         .job-title {
           font-size: 0.92rem;
+        }
+
+        .period {
+          font-size: 0.76rem;
+        }
+
+        .contact-item {
+          font-size: 0.8rem;
+        }
+
+        .job-header {
+          gap: 0;
+        }
+
+        .summary {
+          line-height: 1.22;
+        }
+
+        .job-title {
+          line-height: 1.2;
+        }
+
+        .responsibilities {
+          font-size: 0.72rem;
+          line-height: 1.22;
+          gap: 1px;
+        }
+
+        .job-header p {
+          line-height: 1.2;
+        }
+
+        .education-item,
+        .compact-list li {
+          font-size: 0.74rem;
+        }
+
+        .contact-icon {
+          width: 22px;
+          height: 22px;
+          flex-basis: 22px;
+        }
+
+        .contact-icon svg {
+          width: 13px;
+          height: 13px;
+        }
+
+        .availability strong {
+          font-size: 0.9rem;
+        }
+
+        .availability span {
+          font-size: 0.76rem;
         }
 
         .responsibilities {
@@ -521,7 +531,6 @@
           font-size: 0.78rem;
         }
 
-        .stack-list,
         .compact-list {
           gap: 6px;
         }
@@ -563,12 +572,9 @@
             <p class="role">Desenvolvedor Full Stack em formação</p>
           </div>
           <p class="intro">
-            Desenvolvedor em formação com foco em desenvolvimento full stack,
-            interfaces web e soluções digitais. Tenho adquirido experiência prática com
-            HTML, CSS, JavaScript, Vue.js, Node.js e Git entre outras stacks, além de vivência em
-            ambientes técnicos que exigem análise de problemas, organização e
-            comunicação. Busco oportunidades para construir aplicações
-            funcionais, responsivas e bem estruturadas do front-end ao back-end.
+            Um ano de estágio na We Techhub, em front-end e back-end com
+            Vue.js, React, Next.js, TypeScript e Node.js. Busco oportunidades
+            para construir aplicações responsivas e bem estruturadas.
           </p>
         </div>
 
@@ -669,43 +675,16 @@
           <section class="section" aria-labelledby="sobre-mim">
             <h2 class="section-heading" id="sobre-mim">Sobre mim</h2>
             <p class="summary">
-              Sou uma pessoa dedicada e muito curiosa, ainda no início da
-              minha trajetória como desenvolvedor, mas com bastante vontade
-              de aprender e evoluir a cada projeto. Estou em constante
-              processo de aprendizado, buscando ganhar experiência prática,
-              me aprofundar tecnicamente e crescer como profissional a cada
-              desafio novo. Encaro cada projeto como uma oportunidade de
-              aprender algo a mais, e isso tem me ajudado a evoluir rápido
-              desde que comecei na área.
+              Sou uma pessoa dedicada e curiosa, com foco em desenvolvimento
+              full stack e criação de soluções digitais. No estágio, apliquei
+              HTML, CSS, JavaScript, Vue.js, Node.js e Git na construção de
+              interfaces responsivas e bases de aplicação organizadas, fáceis
+              de manter e evoluir. A experiência anterior em ambientes técnicos
+              fortaleceu minha capacidade de analisar problemas, testar
+              aplicações, entender necessidades de usuários e transformar
+              requisitos em entregas claras. Encaro cada projeto como uma
+              oportunidade de aprender e evoluir.
             </p>
-          </section>
-
-          <section class="section" aria-labelledby="perfil">
-            <h2 class="section-heading" id="perfil">Perfil Profissional</h2>
-            <p class="summary">
-              Tenho foco em desenvolvimento full stack e criação de soluções
-              digitais. No estágio, apliquei HTML, CSS, JavaScript,
-              Vue.js, Node.js e Git na construção de interfaces responsivas e
-              bases de aplicação organizadas, fáceis de manter e evoluir. Minha
-              experiência anterior em ambientes técnicos fortaleceu minha
-              capacidade de analisar problemas, testar aplicações, entender
-              necessidades de usuários e transformar requisitos em entregas
-              claras.
-            </p>
-            <div class="highlights">
-              <div class="highlight">
-                <strong>Front-End</strong>
-                <span>HTML, CSS, JavaScript, Vue.js e responsividade</span>
-              </div>
-              <div class="highlight">
-                <strong>Back-End</strong>
-                <span>Node.js, API Rest, lógica de negócio e integração</span>
-              </div>
-              <div class="highlight">
-                <strong>Software</strong>
-                <span>Git, testes, organização e visão de produto</span>
-              </div>
-            </div>
           </section>
 
           <section class="section" aria-labelledby="experiencia">
@@ -719,31 +698,25 @@
                 </div>
                 <ul class="responsibilities">
                   <li>
-                    Desenvolvimento e evolução do site institucional da We
-                    Techhub, migrando a base de Vue.js para React e
-                    reposicionando a agência como time integrado de
-                    desenvolvimento e performance.
+                    Responsável pela landing page da Lelume, biblioteca digital por
+                    assinatura (<a href="https://lelume.com.br/" target="_blank" rel="noreferrer">lelume.com.br</a>), além de
+                    funcionalidades da aplicação, como o painel de vouchers de
+                    acesso e a integração com Supabase.
                   </li>
                   <li>
-                    Construção de front-end e telas de administração para o
-                    We Party, plataforma de descoberta e gestão de eventos:
-                    app do consumidor (feed social, busca, login) e CMS de
-                    produtores/admin (Next.js, React, TypeScript).
+                    Responsável pelo site institucional da We Techhub
+                    (<a href="https://www.wetechhub.com.br/" target="_blank" rel="noreferrer">wetechhub.com.br</a>), migrando a base de
+                    Vue.js para React.
                   </li>
                   <li>
-                    Desenvolvimento da landing page e de funcionalidades da
-                    aplicação da Lelume, biblioteca digital por assinatura,
-                    incluindo painel de vouchers de acesso e integração com
-                    Supabase.
+                    Atuação no front-end e no back-end do We Party, plataforma de
+                    descoberta e gestão de eventos
+                    (<a href="https://www.wepartyapp.com/" target="_blank" rel="noreferrer">wepartyapp.com</a>): app do consumidor, CMS em
+                    Next.js e API em NestJS, Prisma e PostgreSQL.
                   </li>
                   <li>
-                    Criação de páginas e componentes com Vue.js, React,
-                    TypeScript e Tailwind CSS, mantendo código limpo,
-                    responsivo e fácil de integrar com novas funcionalidades.
-                  </li>
-                  <li>
-                    Organização do código com Git e boas práticas de
-                    versionamento durante a evolução dos projetos.
+                    Criação de páginas e componentes com Vue.js, React, TypeScript
+                    e Tailwind CSS, com versionamento em Git.
                   </li>
                 </ul>
               </article>
@@ -804,16 +777,8 @@
                 </div>
                 <ul class="responsibilities">
                   <li>
-                    Organização de estoque, separação e despacho de mercadorias
-                    com foco em agilidade, precisão e controle da rotina.
-                  </li>
-                  <li>
-                    Apoio à logística de entregas, coordenando prioridades,
-                    rotas e prazos para reduzir atrasos operacionais.
-                  </li>
-                  <li>
-                    Atendimento direto ao cliente para identificação de produtos,
-                    esclarecimento de dúvidas e apoio no processo de compra.
+                    Organização e despacho de mercadorias, apoio à logística de
+                    entregas e atendimento direto ao cliente.
                   </li>
                 </ul>
               </article>
@@ -831,43 +796,20 @@
               <span class="tag">TypeScript</span>
               <span class="tag">Vue.js</span>
               <span class="tag">React</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">Tailwind CSS</span>
               <span class="tag">Node.js</span>
-              <span class="tag">mongodb</span>
-              <span class="tag">cypress</span>
-              <span class="tag">Git</span>
-              <span class="tag">UX/UI</span>
-              <span class="tag">Desenvolvimento Web</span>
+              <span class="tag">NestJS</span>
+              <span class="tag">Prisma</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Supabase</span>
               <span class="tag">APIs REST</span>
+              <span class="tag">Git</span>
+              <span class="tag">Cypress</span>
+              <span class="tag">UX/UI</span>
               <span class="tag">Responsividade</span>
-              <span class="tag">Componentes</span>
-              <span class="tag">Full Stack</span>
             </div>
-          </section>
-
-          <section class="side-panel" aria-labelledby="habilidades">
-            <h2 id="habilidades">Pontos fortes</h2>
-            <ul class="stack-list">
-              <li>
-                <strong>Comunicação clara</strong>
-                Transformo ideias e problemas técnicos em explicações simples,
-                facilitando alinhamento e execução.
-              </li>
-              <li>
-                <strong>Organização</strong>
-                Mantenho código, tarefas e prioridades bem estruturados durante
-                a evolução dos projetos.
-              </li>
-              <li>
-                <strong>Aprendizado rápido</strong>
-                Tenho facilidade para aprender ferramentas e transformar estudo
-                em prática.
-              </li>
-              <li>
-                <strong>Visão de produto</strong>
-                Valorizo sistemas úteis, interfaces objetivas e experiências
-                fáceis de navegar.
-              </li>
-            </ul>
           </section>
 
           <section class="side-panel" aria-labelledby="formacao">
